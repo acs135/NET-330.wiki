@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lab 2-1 - Subnet Design.md",
+                "file": "_Sidebar.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Lab 2-1 - Subnet Design"
+              "title": "_Sidebar"
             }
           }
         ],
@@ -171,13 +171,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Lab 2-1 - Subnet Design.md",
+                "file": "_Sidebar.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Lab 2-1 - Subnet Design"
+              "title": "Outline of _Sidebar"
             }
           },
           {
@@ -211,8 +211,8 @@
   },
   "active": "c6fa2f1578aadaf3",
   "lastOpenFiles": [
-    "Lab 1-1 - Simple Hardware Lab.md",
     "Lab 2-1 - Subnet Design.md",
+    "Lab 1-1 - Simple Hardware Lab.md",
     "Home.md",
     "_Sidebar.md",
     "2026-02-03.md",
