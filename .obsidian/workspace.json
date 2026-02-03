@@ -13,30 +13,44 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lab 1-1 - Simple Hardware Lab.md",
+                "file": "Lab 2-1 - Subnet Design.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Lab 1-1 - Simple Hardware Lab"
+              "title": "Lab 2-1 - Subnet Design"
             }
           },
           {
-            "id": "c6fa2f1578aadaf3",
+            "id": "1ad0f18cfc0cb48b",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Lab 3-1 - Simple DHCP Relay Hardware Lab.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "_Sidebar"
+              "title": "Lab 3-1 - Simple DHCP Relay Hardware Lab"
+            }
+          },
+          {
+            "id": "77a6de6c3bbbc5a0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Lab 3-3 - DHCP Server in Packet Tracer.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Lab 3-3 - DHCP Server in Packet Tracer"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -171,13 +185,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Lab 3-3 - DHCP Server in Packet Tracer.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of _Sidebar"
+              "title": "Outline of Lab 3-3 - DHCP Server in Packet Tracer"
             }
           },
           {
@@ -209,12 +223,14 @@
       "bases:Create new base": false
     }
   },
-  "active": "c6fa2f1578aadaf3",
+  "active": "77a6de6c3bbbc5a0",
   "lastOpenFiles": [
+    "Lab 3-1 - Simple DHCP Relay Hardware Lab.md",
+    "Lab 3-3 - DHCP Server in Packet Tracer.md",
+    "_Sidebar.md",
     "Lab 2-1 - Subnet Design.md",
     "Lab 1-1 - Simple Hardware Lab.md",
     "Home.md",
-    "_Sidebar.md",
     "2026-02-03.md",
     "Untitled.base"
   ]
