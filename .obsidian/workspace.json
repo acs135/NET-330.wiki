@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
+                "file": "Lab 1-1 - Simple Hardware Lab.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Home"
+              "title": "Lab 1-1 - Simple Hardware Lab"
             }
           }
         ]
@@ -156,13 +156,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Home.md",
+                "file": "Lab 1-1 - Simple Hardware Lab.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Home"
+              "title": "Outline of Lab 1-1 - Simple Hardware Lab"
             }
           },
           {
@@ -196,9 +196,9 @@
   },
   "active": "d94a67db22e23842",
   "lastOpenFiles": [
+    "Home.md",
     "Lab 1-1 - Simple Hardware Lab.md",
     "_Sidebar.md",
-    "Home.md",
     "2026-02-03.md",
     "Untitled.base"
   ]

@@ -61,7 +61,7 @@ copy running-config startup-config
 ```
 ---
 
-## Step 5: End Device Configuration
+## Step 4: End Device Configuration
 Using a bootable Kali Linux environment:
 - One computer was configured with an IP address in the `192.168.3.0/24` subnet.
 - One computer was configured with an IP address in the `192.168.1.0/24` subnet.
@@ -71,7 +71,7 @@ This allowed the router to route traffic between the two networks.
 
 ---
 
-## Step 6: Connectivity Testing
+## Step 5: Connectivity Testing
 To verify correct configuration:
 - I initiated a ping from one computer to the other
 - The ping was successful, confirming that:
