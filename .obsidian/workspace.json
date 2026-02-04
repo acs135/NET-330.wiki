@@ -41,16 +41,26 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Lab 3-3 - DHCP Server in Packet Tracer.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "_Sidebar"
+              "title": "Lab 3-3 - DHCP Server in Packet Tracer"
+            }
+          },
+          {
+            "id": "63575f32455cec2e",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -223,14 +233,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "77a6de6c3bbbc5a0",
+  "active": "63575f32455cec2e",
   "lastOpenFiles": [
     "Lab 3-3 - DHCP Server in Packet Tracer.md",
     "Lab 3-1 - Simple DHCP Relay Hardware Lab.md",
     "Lab 1-1 - Simple Hardware Lab.md",
     "Lab 2-1 - Subnet Design.md",
-    "_Sidebar.md",
     "Home.md",
+    "_Sidebar.md",
     "2026-02-03.md",
     "Untitled.base"
   ]
