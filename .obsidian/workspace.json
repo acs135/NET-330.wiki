@@ -213,23 +213,23 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "obsidian-git:Open Git source control": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "77a6de6c3bbbc5a0",
+  "active": "0f3270813c19c9dd",
   "lastOpenFiles": [
     "Lab 3-1 - Simple DHCP Relay Hardware Lab.md",
-    "Lab 3-3 - DHCP Server in Packet Tracer.md",
-    "_Sidebar.md",
     "Lab 2-1 - Subnet Design.md",
     "Lab 1-1 - Simple Hardware Lab.md",
+    "Lab 3-3 - DHCP Server in Packet Tracer.md",
+    "_Sidebar.md",
     "Home.md",
     "2026-02-03.md",
     "Untitled.base"
