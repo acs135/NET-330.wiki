@@ -107,7 +107,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "f35311c24664f525",
@@ -223,12 +224,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0f3270813c19c9dd",
+  "active": "77a6de6c3bbbc5a0",
   "lastOpenFiles": [
     "Lab 3-1 - Simple DHCP Relay Hardware Lab.md",
-    "Lab 2-1 - Subnet Design.md",
-    "Lab 1-1 - Simple Hardware Lab.md",
     "Lab 3-3 - DHCP Server in Packet Tracer.md",
+    "Lab 1-1 - Simple Hardware Lab.md",
+    "Lab 2-1 - Subnet Design.md",
     "_Sidebar.md",
     "Home.md",
     "2026-02-03.md",
