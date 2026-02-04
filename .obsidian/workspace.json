@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lab 3-3 - DHCP Server in Packet Tracer.md",
+                "file": "_Sidebar.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Lab 3-3 - DHCP Server in Packet Tracer"
+              "title": "_Sidebar"
             }
           }
         ],
@@ -107,8 +107,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "f35311c24664f525",
@@ -226,8 +225,8 @@
   },
   "active": "77a6de6c3bbbc5a0",
   "lastOpenFiles": [
-    "Lab 3-1 - Simple DHCP Relay Hardware Lab.md",
     "Lab 3-3 - DHCP Server in Packet Tracer.md",
+    "Lab 3-1 - Simple DHCP Relay Hardware Lab.md",
     "Lab 1-1 - Simple Hardware Lab.md",
     "Lab 2-1 - Subnet Design.md",
     "_Sidebar.md",
