@@ -50,27 +50,21 @@
             }
           },
           {
-            "id": "63575f32455cec2e",
+            "id": "ba004d72ab5ba591",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Lab 4-1 - Small Enterprise Class Lab.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
-            }
-          },
-          {
-            "id": "0904d3804fb56fb3",
-            "type": "leaf",
-            "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Lab 4-1 - Small Enterprise Class Lab"
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -243,12 +237,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0904d3804fb56fb3",
+  "active": "ba004d72ab5ba591",
   "lastOpenFiles": [
     "Lab 3-3 - DHCP Server in Packet Tracer.md",
+    "Lab 4-1 - Small Enterprise Class Lab.md",
     "Lab 3-1 - Simple DHCP Relay Hardware Lab.md",
-    "Lab 1-1 - Simple Hardware Lab.md",
     "Lab 2-1 - Subnet Design.md",
+    "Lab 1-1 - Simple Hardware Lab.md",
     "Home.md",
     "_Sidebar.md",
     "2026-02-03.md",
