@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lab 4-1 - Small Enterprise Class Lab.md",
+                "file": "_Sidebar.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Lab 4-1 - Small Enterprise Class Lab"
+              "title": "_Sidebar"
             }
           }
         ],
@@ -239,8 +239,8 @@
   },
   "active": "ba004d72ab5ba591",
   "lastOpenFiles": [
-    "Lab 3-3 - DHCP Server in Packet Tracer.md",
     "Lab 4-1 - Small Enterprise Class Lab.md",
+    "Lab 3-3 - DHCP Server in Packet Tracer.md",
     "Lab 3-1 - Simple DHCP Relay Hardware Lab.md",
     "Lab 2-1 - Subnet Design.md",
     "Lab 1-1 - Simple Hardware Lab.md",
