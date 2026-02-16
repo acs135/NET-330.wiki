@@ -208,8 +208,8 @@ Screenshot captured of DHCP configuration page.
 ### Enable DNS Service
 
 Created A Records:
-- `dns.twentyfive.com`
-- `dhcp.twentyfive.com`
+- `dns.ten.com`
+- `dhcp.ten.com`
 
 ---
 ### Update DHCP Pools
@@ -224,7 +224,7 @@ Set DNS Server to:
 
 From client:
 ```
-ping dns.twentyfive.com
+ping dns.ten.com
 ```
 
 Name resolved successfully to correct IP.
