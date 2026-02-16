@@ -78,7 +78,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -251,10 +251,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "55b6ecc8cc145a97",
+  "active": "ba004d72ab5ba591",
   "lastOpenFiles": [
-    "Lab 4-1 - Small Enterprise Class Lab.md",
     "Lab 5-1 - Small Enterprise Healthcare Network.md",
+    "Lab 4-1 - Small Enterprise Class Lab.md",
     "Lab 1-1 - Simple Hardware Lab.md",
     "Lab 2-1 - Subnet Design.md",
     "Lab 3-1 - Simple DHCP Relay Hardware Lab.md",

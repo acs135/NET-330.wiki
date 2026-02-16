@@ -7,3 +7,4 @@
 ### [[Lab 3-3 - DHCP Server in Packet Tracer]]
 # Week 4
 ### [[Lab 4-1 - Small Enterprise Class Lab]]
+### [[Lab 5-1 - Small Enterprise Healthcare Network]]
