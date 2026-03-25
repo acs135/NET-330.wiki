@@ -12,3 +12,7 @@
 # Week 6
 ### [[Lab 6-1 - Static NAT]]
 ### [[Lab 6-2 - PAT]]
+# Week 8
+### [[Lab 8-1 - OSPF]]
+# Week 9
+### [[Lab 9-1 & 2 - OSPF + BGP]]

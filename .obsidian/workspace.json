@@ -8,77 +8,21 @@
         "type": "tabs",
         "children": [
           {
-            "id": "d94a67db22e23842",
+            "id": "7e7caa76e5cc74e1",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lab 2-1 - Subnet Design.md",
+                "file": "Lab 9-1 & 2 - OSPF + BGP.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Lab 2-1 - Subnet Design"
+              "title": "Lab 9-1 & 2 - OSPF + BGP"
             }
           },
           {
-            "id": "1ad0f18cfc0cb48b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Lab 1-1 - Simple Hardware Lab.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Lab 1-1 - Simple Hardware Lab"
-            }
-          },
-          {
-            "id": "55b6ecc8cc145a97",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Lab 5-1 - Small Enterprise Healthcare Network.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Lab 5-1 - Small Enterprise Healthcare Network"
-            }
-          },
-          {
-            "id": "77a6de6c3bbbc5a0",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Lab 3-3 - DHCP Server in Packet Tracer.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Lab 3-3 - DHCP Server in Packet Tracer"
-            }
-          },
-          {
-            "id": "ba004d72ab5ba591",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Lab 5-1 - Small Enterprise Healthcare Network.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Lab 5-1 - Small Enterprise Healthcare Network"
-            }
-          },
-          {
-            "id": "dbc09efe3feeb641",
+            "id": "8b247d4e100028de",
             "type": "leaf",
             "state": {
               "type": "webviewer",
@@ -90,65 +34,8 @@
               "icon": "globe-2",
               "title": "Net-330 Tech Journal"
             }
-          },
-          {
-            "id": "7c3037458396bf40",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Lab 3-1 - Simple DHCP Relay Hardware Lab.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Lab 3-1 - Simple DHCP Relay Hardware Lab"
-            }
-          },
-          {
-            "id": "9625a1de7d50ce18",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Lab 5-1 - Small Enterprise Healthcare Network.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Lab 5-1 - Small Enterprise Healthcare Network"
-            }
-          },
-          {
-            "id": "892455132c411a6b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Lab 6-2 - PAT.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Lab 6-2 - PAT"
-            }
-          },
-          {
-            "id": "e301aaff4365c47e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Lab 8-1 - OSPF.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Lab 8-1 - OSPF"
-            }
           }
-        ],
-        "currentTab": 9
+        ]
       }
     ],
     "direction": "vertical"
@@ -205,8 +92,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "f35311c24664f525",
@@ -307,11 +193,11 @@
         "currentTab": 5
       },
       {
-        "id": "8ae27af4cecf1732",
+        "id": "aeff26dd84dffd1e",
         "type": "tabs",
         "children": [
           {
-            "id": "1174f0a08425c864",
+            "id": "e301aaff4365c47e",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -342,14 +228,15 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e301aaff4365c47e",
+  "active": "7e7caa76e5cc74e1",
   "lastOpenFiles": [
+    "_Sidebar.md",
+    "Lab 9-1 & 2 - OSPF + BGP.md",
     "Lab 8-1 - OSPF.md",
     "Lab 6-2 - PAT.md",
-    "Lab 6-1 - Static NAT.md",
-    "_Sidebar.md",
     "Lab 5-1 - Small Enterprise Healthcare Network.md",
     "Lab 3-1 - Simple DHCP Relay Hardware Lab.md",
+    "Lab 6-1 - Static NAT.md",
     "Lab 2-1 - Subnet Design.md",
     "Lab 3-3 - DHCP Server in Packet Tracer.md",
     "Lab 4-1 - Small Enterprise Class Lab.md",
