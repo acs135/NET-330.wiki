@@ -1,0 +1,9 @@
+# Week 1
+### [[Lab 1-1 - Simple Hardware Lab]]
+# Week 2
+### [[Lab 2-1 - Subnet Design]]
+# Week 3
+### [[Lab 3-1 - Simple DHCP Relay Hardware Lab]]
+### [[Lab 3-3 - DHCP Server in Packet Tracer]]
+# Week 4
+### [[Lab 4-1 - Small Enterprise Class Lab]]
